@@ -1,0 +1,12 @@
+{
+  "series": "demo.queue_seconds{engine=demo}",
+  "instance": "boot-a",
+  "timestamp": 100,
+  "count": 10000,
+  "buckets": {
+    "1": 10000,
+    "10": 10000,
+    "20": 10000,
+    "+Inf": 10000
+  }
+}

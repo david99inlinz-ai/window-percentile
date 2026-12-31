@@ -1,0 +1,4 @@
+Window Percentile is independently implemented and licensed under Apache-2.0.
+The production patch in patches/relax-1626-collector.patch is from Zhu-Pengming's
+Relax PR #1626, revision b94071ec10fa44c8b7c1f5e6014ee65cbdee4b7c.
+Upstream source: Copyright (c) 2026 Relax Authors. All Rights Reserved.
